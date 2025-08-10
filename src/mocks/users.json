@@ -1,0 +1,16 @@
+[
+  { "id": 1, "email": "maria.garcia@gmail.com", "name": "María García" },
+  { "id": 2, "email": "juan.perez@gmail.com", "name": "Juan Pérez" },
+  { "id": 3, "email": "ana.lopez@gmail.com", "name": "Ana López" },
+  { "id": 4, "email": "carlos.sanchez@gmail.com", "name": "Carlos Sánchez" },
+  { "id": 5, "email": "sofia.martinez@gmail.com", "name": "Sofía Martínez" },
+  { "id": 6, "email": "diego.fernandez@gmail.com", "name": "Diego Fernández" },
+  {
+    "id": 7,
+    "email": "valentina.romero@gmail.com",
+    "name": "Valentina Romero"
+  },
+  { "id": 8, "email": "lucas.diaz@gmail.com", "name": "Lucas Díaz" },
+  { "id": 9, "email": "martin.torres@gmail.com", "name": "Martín Torres" },
+  { "id": 10, "email": "camila.vazquez@gmail.com", "name": "Camila Vázquez" }
+]

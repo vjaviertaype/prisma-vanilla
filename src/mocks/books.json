@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "author": "David Goggins",
+    "publish": "2022-04-01T00:00:00.000Z",
+    "title": "No me puedes lastimar",
+    "isAvailable": true
+  },
+  {
+    "id": 2,
+    "author": "Gabriel García Márquez",
+    "publish": "1967-06-05T00:00:00.000Z",
+    "title": "Cien años de soledad",
+    "isAvailable": true
+  },
+  {
+    "id": 3,
+    "author": "Isabel Allende",
+    "publish": "1982-01-01T00:00:00.000Z",
+    "title": "La casa de los espíritus",
+    "isAvailable": false
+  },
+  {
+    "id": 4,
+    "author": "J. K. Rowling",
+    "publish": "1997-06-26T00:00:00.000Z",
+    "title": "Harry Potter y la piedra filosofal",
+    "isAvailable": true
+  },
+  {
+    "id": 5,
+    "author": "George Orwell",
+    "publish": "1949-06-08T00:00:00.000Z",
+    "title": "1984",
+    "isAvailable": true
+  },
+  {
+    "id": 6,
+    "author": "Jane Austen",
+    "publish": "1813-01-28T00:00:00.000Z",
+    "title": "Orgullo y prejuicio",
+    "isAvailable": false
+  },
+  {
+    "id": 7,
+    "author": "Paulo Coelho",
+    "publish": "1988-04-01T00:00:00.000Z",
+    "title": "El alquimista",
+    "isAvailable": true
+  },
+  {
+    "id": 8,
+    "author": "Miguel de Cervantes",
+    "publish": "1605-01-16T00:00:00.000Z",
+    "title": "Don Quijote de la Mancha",
+    "isAvailable": true
+  },
+  {
+    "id": 9,
+    "author": "Mark Twain",
+    "publish": "1884-12-10T00:00:00.000Z",
+    "title": "Las aventuras de Huckleberry Finn",
+    "isAvailable": false
+  },
+  {
+    "id": 10,
+    "author": "Antoine de Saint-Exupéry",
+    "publish": "1943-04-06T00:00:00.000Z",
+    "title": "El principito",
+    "isAvailable": true
+  },
+  {
+    "id": 11,
+    "author": "J. R. R. Tolkien",
+    "publish": "1954-07-29T00:00:00.000Z",
+    "title": "La comunidad del anillo",
+    "isAvailable": true
+  },
+  {
+    "id": 12,
+    "author": "Herman Melville",
+    "publish": "1851-11-14T00:00:00.000Z",
+    "title": "Moby-Dick",
+    "isAvailable": false
+  },
+  {
+    "id": 13,
+    "author": "Ernest Hemingway",
+    "publish": "1952-09-01T00:00:00.000Z",
+    "title": "El viejo y el mar",
+    "isAvailable": true
+  },
+  {
+    "id": 14,
+    "author": "Harper Lee",
+    "publish": "1960-07-11T00:00:00.000Z",
+    "title": "Matar a un ruiseñor",
+    "isAvailable": true
+  },
+  {
+    "id": 15,
+    "author": "Leo Tolstói",
+    "publish": "1869-01-01T00:00:00.000Z",
+    "title": "Guerra y paz",
+    "isAvailable": false
+  },
+  {
+    "id": 16,
+    "author": "Franz Kafka",
+    "publish": "1915-11-01T00:00:00.000Z",
+    "title": "La metamorfosis",
+    "isAvailable": true
+  },
+  {
+    "id": 17,
+    "author": "F. Scott Fitzgerald",
+    "publish": "1925-04-10T00:00:00.000Z",
+    "title": "El gran Gatsby",
+    "isAvailable": true
+  },
+  {
+    "id": 18,
+    "author": "Victor Hugo",
+    "publish": "1862-04-03T00:00:00.000Z",
+    "title": "Los miserables",
+    "isAvailable": false
+  },
+  {
+    "id": 19,
+    "author": "Mario Vargas Llosa",
+    "publish": "1969-01-01T00:00:00.000Z",
+    "title": "Conversación en La Catedral",
+    "isAvailable": true
+  },
+  {
+    "id": 20,
+    "author": "Stephen King",
+    "publish": "1986-09-15T00:00:00.000Z",
+    "title": "It",
+    "isAvailable": true
+  }
+]

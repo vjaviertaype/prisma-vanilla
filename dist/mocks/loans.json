@@ -1,0 +1,62 @@
+[
+    {
+        "userId": 1,
+        "bookId": 2,
+        "loanDate": "2025-07-01T10:00:00.000Z",
+        "returnDate": "2025-07-08T10:00:00.000Z"
+    },
+    {
+        "userId": 3,
+        "bookId": 4,
+        "loanDate": "2025-07-10T15:30:00.000Z",
+        "returnDate": "2025-07-17T15:30:00.000Z"
+    },
+    {
+        "userId": 5,
+        "bookId": 7,
+        "loanDate": "2025-07-12T12:00:00.000Z",
+        "returnDate": "2025-07-19T12:00:00.000Z"
+    },
+    {
+        "userId": 2,
+        "bookId": 10,
+        "loanDate": "2025-06-25T09:00:00.000Z",
+        "returnDate": "2025-07-02T09:00:00.000Z"
+    },
+    {
+        "userId": 4,
+        "bookId": 1,
+        "loanDate": "2025-07-15T16:00:00.000Z",
+        "returnDate": "2025-07-22T16:00:00.000Z"
+    },
+    {
+        "userId": 8,
+        "bookId": 13,
+        "loanDate": "2025-07-03T14:00:00.000Z",
+        "returnDate": "2025-07-10T14:00:00.000Z"
+    },
+    {
+        "userId": 9,
+        "bookId": 11,
+        "loanDate": "2025-07-05T10:30:00.000Z",
+        "returnDate": "2025-07-12T10:30:00.000Z"
+    },
+    {
+        "userId": 6,
+        "bookId": 16,
+        "loanDate": "2025-07-01T08:00:00.000Z",
+        "returnDate": "2025-07-08T08:00:00.000Z"
+    },
+    {
+        "userId": 7,
+        "bookId": 3,
+        "loanDate": "2025-07-08T11:00:00.000Z",
+        "returnDate": "2025-07-15T11:00:00.000Z"
+    },
+    {
+        "userId": 10,
+        "bookId": 5,
+        "loanDate": "2025-07-09T13:00:00.000Z",
+        "returnDate": "2025-07-16T13:00:00.000Z"
+    }
+]
